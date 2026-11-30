@@ -1,0 +1,36 @@
+﻿episode_01b_file,sha256,proposed_disposition,new_shot_or_reason,QA_status
+1.mp4,021d08d324718ac917efdeb061d60e9859280085f2de351cd443fdac80523b9f,Candidate reuse,S001-SF-SH01,Sample-frame review only; full audio/motion audit pending
+10.mp4,9415f072ee081163926d3b9a47f85da029ac3af6c37e353fe99dfe87c820eafd,Reserve,SH04 envelope study; optional cutaway,Sample-frame review only; full audio/motion audit pending
+11.mp4,0f72aea41ed1c4b8aa60390a7602de567f9c3617b0fc0054740a1535f63aae1d,Candidate reuse,S001-SF-SH05,Sample-frame review only; full audio/motion audit pending
+12a.mp4,8d5481612d90d44bb35af93071f954f292222b514741e999e062414815a2340e,Reserve,SH06 alternate; curved arch in sample,Sample-frame review only; full audio/motion audit pending
+12b.mp4,33a4e9a54461f2081fc3402eaddea2804895330bed232d90c01e971f41022f65,Candidate reuse,S001-SF-SH06,Sample-frame review only; full audio/motion audit pending
+13.mp4,a13ccdf1be68e6e8b438be58e2e69f8c41cc640823ab800fba27a6e49d465505,Candidate reuse,S001-SF-SH09,Sample-frame review only; full audio/motion audit pending
+2.mp4,34ed9251c48cf2406872b6b1089d09f93369ebd9a87b80555b1cc2bbc944b222,Candidate reuse,S001-SF-SH02,Sample-frame review only; full audio/motion audit pending
+3.mp4,a9acb96ce00d6e7cc400bdd670707d69f282c54972d47e2b20d8f7b6177dce9a,Omit,Hall call cut; corridor depth risk,Sample-frame review only; full audio/motion audit pending
+4.mp4,fdda1a469ae3ec9014ba9508a047a72a14358546480861de951af50a3bbfda4a,Omit,Storeroom entry cut,Sample-frame review only; full audio/motion audit pending
+5.mp4,8b6ef30628cb1dc0664e83c8ae19dd7d887561976202de6003cb6b41aacc6418,Candidate reuse,S001-SF-SH03,Sample-frame review only; full audio/motion audit pending
+6.mp4,7278b49a1a5a9a858e78e581674f8ab29f46c8574dc227000ec8d9980bea155c,Reserve,"SH06 posture transition, may contain unmatched dialogue",Sample-frame review only; full audio/motion audit pending
+7.mp4,9a865e23b15f744030ddd2214516ae783aaadbc61f1b7b6c68e5592aaefee8f0,Reserve,Crash insert or sound only; use if pacing warrants,Sample-frame review only; full audio/motion audit pending
+8.mp4,5eae0bd36de62d2259b3d354773ac9e83e1bfc1f89b972c795544f607e59049d,Reserve,SH08 kitchen reaction alternate; set drift,Sample-frame review only; full audio/motion audit pending
+9.mp4,9916ec3c393d53d810acb686f462ad4440ba3fe61b4cac7dd6cea5a167c17648,Candidate reuse,S001-SF-SH04,Sample-frame review only; full audio/motion audit pending
+Man_opening_envelope_on_table_7f75c667.mp4,ef17b564a231519c7c69dfd7545ff705d150eb54970021a0e0687f469dff0622,Reserve,SH10 alternate opening; check paper/hand states,Sample-frame review only; full audio/motion audit pending
+Man_opening_envelope_on_table_849f2a90.mp4,1f06dbf78fca0b2b959fb75d66792de9afc76f9cf061e1073a086b46b83fc752,Candidate reuse,S001-SF-SH10,Sample-frame review only; full audio/motion audit pending
+Man_placing_envelope_on_table_6607ad8e.mp4,c000971a3aa6238f7ed9f7a110e4b2061587612cbcc090881e8968af0e6223ea,Candidate reuse,S001-SF-SH07,Sample-frame review only; full audio/motion audit pending
+Man_reacting_to_envelope_5ac6798a.mp4,c3cff50c56039945c9b6a5d4242f88b5dcea2bba1d8912d0f1ca743bbf426b8d,Reserve,SH06 alternate reaction,Sample-frame review only; full audio/motion audit pending
+Man_reading_letter_in_shock_afa0830b.mp4,d9e98961663200150b908f48d2f7610943d353078da45c179a60e49bb26cf3ce,Reserve,SH11 alternate; cream collar/likeness check,Sample-frame review only; full audio/motion audit pending
+Man_reads_letter_in_shock_00a74e01.mp4,ecb9d4edf24fca2fb7a0f17182f8e5c856dc876f7284c188bfb44bacf0fdd109,Reserve,SH11 alternate; backdrop/voice check,Sample-frame review only; full audio/motion audit pending
+Man_shifting_papers_in_box_a79d687b.mp4,d62ec408e635d7717e1da0dc8c190c0bed9d761dc341276c125caa16a4edb017,Reserve,SH03 alternate sorting,Sample-frame review only; full audio/motion audit pending
+Man_sitting_in_chair_calling_a20c8502.mp4,1354ff8c8e80e1ae587d5e60813acf3e645ef6d1f96d61b1df1962986390d009,Reserve,SH02 alternate; mouth/audio check,Sample-frame review only; full audio/motion audit pending
+Man_speaking_about_envelope_8e58bddf.mp4,e06259e62eb5b1e5f13b44c282883aad515b0f1c3c3b9c7144da896a1514b2f9,Reserve,SH09 alternate; dialogue verification,Sample-frame review only; full audio/motion audit pending
+Man_speaking_in_room_178194d1.mp4,513838fa7ea2639c4fe277a5bbc01810d02b60ef6b496781bf30134c1364032b,Omit,Hall call cut; background drift,Sample-frame review only; full audio/motion audit pending
+Person_opening_envelope_on_table_6bee32f4.mp4,8f3e6e66e103072638d173aea884f8df4500f5b1e6559cc1adc6a2363907352a,Reserve,SH10 alternate opening; verify camera and hands,Sample-frame review only; full audio/motion audit pending
+Woman_speaking_in_kitchen_4c650287.mp4,41160b001b9dfcd2af3c6ac1b8574dd4f4872e80d859aff0b12aa17e2288c980,Reserve,SH08 alternate; may require silent segment,Sample-frame review only; full audio/motion audit pending
+Woman_standing_at_kitchen_doorway_ae3a7981.mp4,6312ae4fe5b852ec1866eb9e15c4930cee33d527c0d225e4f152ff086f538779,Candidate reuse,S001-SF-SH08,Sample-frame review only; full audio/motion audit pending
+Woman_stirring_pot_in_kitchen_075971f6.mp4,be194e392c8c21dff37f1d7d2955b404fe068487f0c403913c129e555dcf051f,Reserve,Opening cutaway; use only if needed,Sample-frame review only; full audio/motion audit pending
+Woman_stirring_soup_in_kitchen_58bd5475.mp4,cb4ea6bd2126bbb1348fbe8f87019cc45df46fa8db34b138bbc81db486021afe,Reserve,Opening cutaway; use only if needed,Sample-frame review only; full audio/motion audit pending
+Woman_wiping_hands_in_doorway_90a2aa33.mp4,037fcb524bb14e414e80c791d6a7e72b4cc2c7049fe0b6f3181470a0265d4b69,Reserve,SH08 alternate; conspicuous costume difference in sample,Sample-frame review only; full audio/motion audit pending
+Woman_wiping_hands_in_kitchen_5ad1b328.mp4,c982b15ea138196b66a8d5e4033f09c10c09a2d3b2ee96c527763b0fa50c8413,Reserve,SH08 alternate; mouth/wardrobe check,Sample-frame review only; full audio/motion audit pending
+Young_male_reading_letter_61189924.mp4,1dda4c75d519db482d52c1a770d8550397dc5b6796cc86d79f5107c70b9da910,Reserve,SH11 alternate; verify text and voice,Sample-frame review only; full audio/motion audit pending
+Young_man_demanding_truth_1c4c178e.mp4,ff34ac6e64acacc29ada844ee976cec417c2ccece1ad0301be9e2cffb3ded450,Reserve,SH09 alternate; foreground shoulder risk,Sample-frame review only; full audio/motion audit pending
+Young_man_reading_letter_7917c027.mp4,a07a5ce45a3fe765f122c215dd4fe1ac271c4b4595d196070e842d0c31144c6c,Candidate reuse,S001-SF-SH11,Sample-frame review only; full audio/motion audit pending
+Young_man_reading_letter_9018bac4.mp4,5f0b37ffeb9bd8829179aaf01688f139e0a910d3f77ec4dd195ce131cb6459cf,Reserve,SH11 alternate reading,Sample-frame review only; full audio/motion audit pending
