@@ -1,0 +1,1 @@
+This folder contains a complete ten-episode scene-structured narrated-film adaptation DRAFT with selected source speech and narration, not a fully timed shooting script. Episode 1 separate 34-shot prompt plan remains the current short-form production guide. No claim is made that the entire 20,000-word story fits a four-minute episode.
