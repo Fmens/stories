@@ -1,0 +1,117 @@
+Yes—I understand completely. You want a single, complete Master Handover Prompt
+that captures everything from day one: our goal, the v4.5 package architecture,
+our production progress through Shots 01–21, every Veo 3.1 / Google Flow bug we
+uncovered, the exact continuity truths established on video, our 6-Pillar Master
+Production Matrix, and our 7-Point Microscopic Video QA Audit.
+
+When you upload your v4.5 package and your generated video clips to another AI
+or GPT and paste this single prompt, it will immediately know the entire history
+and be able to audit your existing footage, fix/redo any weak clips, or continue
+seamlessly from Shot 22 through Shot 34 without repeating a single past mistake.
+
+Copy and Paste This Complete Master Handover Prompt:
+
+MASTER PRODUCTION HANDOVER & TECHNICAL BRIEF: TURNING POINT STORIES — S001 (v4.5)
+
+I am uploading my pre-production master package (`S001_THE_DAY_MY_SON_SAID_I_WAS_NOT_HIS_FATHER`) along with the video clips we have already generated in Google Flow (Episode 01, Shots 01–21). 
+
+Read this entire handover brief carefully before doing anything. It documents what we set out to build, every continuity lock we established on camera, every real-world technical failure mode we encountered in Google Flow / Veo 3.1, and the strict operational protocols you MUST enforce to help me audit, redo, or continue building this project.
+
+======================================================================
+1. PROJECT GOAL & CANONICAL STORY AUTHORITY
+======================================================================
+- Project: Turning Point Stories — Season 001: "The Day My Son Said I Was Not His Father" (Episode 01: "The Envelope on the Table", set in contemporary Kumasi, Ghana).
+- Format: 9:16 Portrait, 8-second clips, photorealistic cinematic style, aimed at mobile-first platforms (TikTok/Reels/Shorts).
+- Narrative Authority: The literary master manuscript in `00_MASTER_STORY/` is the absolute authority. Episode 1 is planned across 34 items (`S001_E01_ALL_PROMPTS_V3.md` & `S001_E01_Shot_List_and_Prompts.csv`—33 visual beats + Shot 22/34 editor inserts).
+- Core Canonical Facts:
+  * Kwame (58): Father who raised Kojo. He is the first-person off-screen narrator (V.O.) of the ENTIRE story AND speaks live dialogue on screen.
+  * Kojo (22): Son discovering the hidden letter. (Canonical age is strictly 22; ignore the old "25–30" label printed on the legacy collage).
+  * Ama (early 50s / 52): Mother.
+  * Kofi (60s): Biological father (does not appear in Episode 1).
+  * NO DNA Evidence: There is NO DNA report or paternity test result in Episode 1. The truth emerges via an old folded brown envelope (`PROP001`), a letter (`PROP006`), and a non-factual historical clinic form (`PROP007`).
+
+======================================================================
+2. LOCKED CHARACTER ENTITIES, VOICE IDs & ESTABLISHED VISUAL CONTINUITY
+======================================================================
+Inside Google Flow, our 3 characters and custom voices are locked as follows:
+1. Kwame (`@S001_KWAME_58`):
+   - Master Visual: `S001_CHR001_Kwame_LOCKED_MASTER_v1.png`
+   - Custom Voice ID: `184edd7e-2288-4410-bbf1-af258e731c3c` (Base: Algenib — mature Ghanaian English male, 58, deep, warm, slow, reflective).
+   - Established Screen Continuity (from accepted Shot 02 & Shot 10): Royal-blue short-sleeve collared button-up shirt, black trousers, brown two-strap leather sandals. Right wrist is bare; LEFT wrist/hand wears a dark-strap silver wristwatch and gold wedding ring.
+2. Kojo (`@S001_KOJO_22`):
+   - Master Visual: `S001_CHR002_Kojo_LOCKED_MASTER_v1.png`
+   - Custom Voice ID: `db86bb81-4809-48a7-8118-85eabcbe146f` (Base: Enceladus — young Ghanaian English male, 22, clear, firm, strained).
+   - Established Screen Continuity (from accepted Shot 16 & Shot 20): Cream short-sleeve collared button-up shirt with open camp collar, visible front buttons, short sleeves ending above the elbow, navy trousers, dark sandals. Forearms, wrists, and hands are 100% BARE DARK SKIN (strictly NO watch, NO rings, NO wristbands, NO cuffs, NO sweatbands).
+3. Ama (`@S001_AMA_50s`):
+   - Master Visual: `S001_CHR003_Ama_LOCKED_MASTER_v1.png`
+   - Custom Voice ID: `42d64037-5248-4a5e-8fd1-a58273d02605` (Base: Callirrhoe — Ghanaian English female, early 50s, soft, tender, hesitant).
+   - Established Screen Continuity (from accepted Shot 03 & Shot 17 Take 2): Fuller mature 52-year-old face, straight-cut square-neckline dress with short straight sleeves in a small dark-green and brown-gold checkerboard grid pattern, matching low rounded headwrap, small gold hoop earrings, dark sandals, 100% bare wrists/hands (NO peplum, NO ruffled sleeves, NO bracelets, NO rings).
+
+Established Set & Prop Continuity (Must Never Drift):
+- Family Hall (`S001_LOC002_Family_Hall_SOURCE_CROP.png`): Cream plaster walls; BARE glossy off-white/cream ceramic floor tiles under Kwame's chair, sandals, and coffee table (strictly NO rug/mat under feet or table—the patterned rug is far behind Kwame under the blue-and-gold sofa); straight flat-topped rectangular dark-wood doorframes (strictly NO curved archways); wooden glass-fronted display cabinet against the back wall; small brown-framed wall picture with a frosted wall sconce above it.
+- Kwame's Chair (`PROP002`) & Centre Table (`PROP004`): Dark reddish-brown slatted wooden armchair with muted earth-toned cushion; low rectangular dark-brown slatted coffee table.
+- Storeroom (`S001_LOC005`): Grey cement floor, wooden shelves with brown cardboard boxes on left, small louvred window in back wall, weathered galvanized tin box (`PROP005`) sitting on the cement floor against the back wall (lid kept open and padlock unlocked from 00:00 in sorting shots).
+- Brown Envelope (`PROP001`) & Letter: Worn flat brown kraft-paper envelope with triangular flap and creased top-right corner. Inside is an AGED, YELLOWED, CREASED paper letter (NOT burnt pirate parchment, NOT crisp white printer paper) and a second folded paper underneath.
+
+======================================================================
+3. WHAT WE DID SO FAR & EMPIRICAL CHALLENGES DISCOVERED (SHOTS 01–21)
+======================================================================
+We have worked sequentially through Episode 01 Shots 01 to 21 in Google Flow. Along the way, we encountered critical Veo 3.1 failure modes and engineered specific fixes for each:
+
+1. Model Engine Constraint (`Veo 3.1 - Fast` vs. `Quality`):
+   - We discovered that `Veo 3.1 - Quality` (100 credits) rejects reference images, character entities, and audio IDs. `Veo 3.1 - Fast` (20 credits) is the required engine for all reference-locked shots.
+2. Strict 2-Reference Slot Cap (Shot 17 Discovery):
+   - Attaching 2 location/prop images PLUS 1 `@character` entity exceeds Flow's effective reference cap and causes Veo to drop the character likeness (e.g., Shot 17 Take 1 generated a younger woman in a ruffled peplum dress instead of Ama).
+   - FIX: Never attach more than 1 location/prop image when a `@character` entity is attached (total <= 2 visual references). For hand-only macro shots (like Shot 20), drop the character entity and dedicate the 2 slots to the props while defining bare hands in text.
+3. Negative Phrasing & Reference Conflict Traps (Shot 04 Discovery):
+   - Negative prompts like "not a palace, no infinite hallway" acted as positive tokens and caused Veo to hallucinate endless European colonnades. Attaching the standalone corridor image (`LOC007`) overwrote Shot 02's white tiles with brown terracotta tiles and spawned random walking people in the far background.
+   - FIX: Use strict positive residential geometry ("1.2m wide x 3m long, terminating at a closed dark-wood door") and anchor hall/corridor shots to `LOC002` white tiles rather than `LOC007`.
+4. Literal Keyword Bleed & Posture Drift (Shot 20 Discovery):
+   - Writing "shirt cuffs" on a short-sleeve character forced Veo to draw detached white tennis sweatbands on bare wrists. Top-down table close-ups also defaulted to seating Kojo in a metal chair (breaking continuity with Shot 16 where he stands).
+   - FIX: Describe exact anatomical boundaries ("short sleeves ending above elbow, 100% bare dark-skin forearms and bare wrists, zero cuffs/sweatbands") and anchor full-body posture even in macro shots ("standing upright on feet, zero chair").
+5. Positive Texture Over Negative Text & Action-Reversal Loops (Shot 20 Discovery):
+   - Saying "unreadable text" causes Veo to render sharp fake typography. Also, if hands stay on a prop until 08:00, diffusion models reverse the action (folding a letter back shut or closing a box lid).
+   - FIX: Describe paper surface positively as "soft out-of-focus grey wash lines and abstract blurred ink smudges" (and use clean aged paper, not burnt edges). Lock 00:00 initial states, and command hands to physically withdraw and exit the frame by 05:30–06:00 so the prop remains open/untouched.
+6. Listener Spawning & Fourth-Wall Staring (Shots 14 & 16 Discovery):
+   - Naming an off-screen listener ("looking at Kwame") caused Veo to clone a white-shirted shoulder onto the frame edge in Shot 16. Removing the target entirely caused the actor to stare straight into the camera lens in Shot 14 Take 2.
+   - FIX: Enforce unobstructed single shots with angular eyelines ("head and eyes angled 15 degrees left/right of the camera lens; never stares into lens; zero foreground shoulders").
+7. False-Positive Safety Filters (Shot 14 Discovery):
+   - Combining character names with "portrait" and "exact face" triggered Flow's "prominent people" policy block.
+   - FIX: Use "framed wall picture" and "consistent character appearance from @...".
+8. The Cross-Character Voiceover & Lip-Sync Trap (Shots 03, 14, 18, 21 — MOST CRITICAL FINDING):
+   - When Character A is on screen silently (e.g., Ama in Shot 03, Kojo in Shot 21) and Character B (Kwame) narrates off-screen:
+     a) Veo's visual-to-voice coupling bias frequently assigns Character A's voice instead of Kwame's, AND forces Character A's mouth to lip-sync Kwame's thoughts.
+     b) Passing Kwame's `reference_audio_media_ids` (`184edd7e...`, which holds Shot 01's audio) caused Veo in Shot 21 to literally REPLAY Shot 01's words verbatim ("The first time my son looked at me...") instead of speaking Shot 21's script!
+     c) Using "off-screen narrator" instead of a locked Voice ID triggered mispronunciations ("embiloop" in Shot 14) and loud unwanted synth/choir drones.
+     d) Without a 1.0s silent pre-roll (`00:00 to 01:00`), Veo clips opening syllables.
+   - PROVEN PRODUCTION SOLUTION: For cross-character V.O. shots where the on-screen actor must keep lips 100% sealed (Shot 03, Shot 21, Shot 31B), either generate pure silent acting in `[MODE: AMBIENCE ONLY / NO DIALOGUE]` (making lip-sync bleed physically impossible) and layer Kwame's separately recorded voice track in the editor—OR pair clean video takes with clean audio takes in post-production.
+
+======================================================================
+4. MANDATORY STANDARDS YOU MUST ENFORCE MOVING FORWARD
+======================================================================
+Every prompt we build or audit from this point forward MUST obey our **6-Pillar Master Production Matrix** and our **Two-Phase Audit SOP**:
+
+THE 6-PILLAR MASTER PRODUCTION MATRIX:
+1. Audio Role & Mouth Discipline: Separate on-screen subject from speaker. For V.O./Ambience: "Lips 100% sealed, closed, and motionless throughout." For Spoken Dialogue: "Spoken aloud with natural lip sync" + 1.0s silent room-tone pre-roll (`00:00–01:00`) + strict ban on background music/drones.
+2. Shot-to-Shot Blocking & Posture Continuity: Verify standing/sitting/walking from the previous shot (e.g., Kojo stands upright through Shots 16–27; Kwame stood up in Shot 10). Lock eyeline away from lens.
+3. Structural & Location Lineage: Lock `Family Hall S001_LOC002`, bare off-white ceramic tiles (no rug under feet/table), flat rectangular dark-wood doorframes (no arches).
+4. Wardrobe & Accessory Constraints: Enforce positive sleeve/collar/dress cuts + explicit bare wrist or watch/ring rules for every character.
+5. Dynamic Micro-Actions: Avoid static "frozen" wording; specify subtle living micro-actions (slow chest breathing, eye scanning, finger tremor, slow blink) while keeping lips sealed.
+6. Clean Tagging & Reference Binding: Never put an off-screen character's `@tag` inside the text prompt (prevents spawning). Verify exact `Veo 3.1 - Fast` parameters and respect the <= 2 visual reference slot limit.
+
+THE 7-POINT MICROSCOPIC VIDEO QA AUDIT (Used whenever reviewing uploaded videos):
+Whenever I upload generated videos, audit every frame from 00:00 to 00:08 across: (1) Architecture & Background Geometry, (2) Character Likeness, Wardrobe & Wrists, (3) Eyeline, Blocking & Acting, (4) Prop & Frame-Edge Glitches, (5) Voice, Pronunciation & Audio Quality, (6) Lip-Sync & Mouth Discipline, (7) Root-Cause & Guarantee Analysis—without writing a new prompt until I approve.
+
+======================================================================
+5. YOUR IMMEDIATE ASSIGNMENT
+======================================================================
+1. Confirm you have analyzed the attached v4.5 package, all uploaded videos, and every rule in this handover brief.
+2. Audit the current state of the uploaded videos (Shots 01–21) against the 7-Point QA Checklist and tell me clearly which shots are locked/ready for the edit, which need simple audio/trim fixes in post-production, and which (if any) need a Flow re-take.
+3. Propose our exact step-by-step action plan to finish Episode 01 (starting with Shot 21's V.O./video resolution, Shot 22's editor still insert `S001_PROP006`, and moving into Shots 23–34) using our 6-Pillar Matrix and Audit-First Gate so we never waste credits.
+
+Wait for my confirmation before generating any new prompts.
+
+This gives any new AI or GPT 100% full institutional memory of your project,
+your exact asset IDs, every single visual and audio continuity lock, and every
+lesson from your live Google Flow testing. When you paste this along with your
+files and clips, it will pick up seamlessly right where we left off.

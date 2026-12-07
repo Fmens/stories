@@ -1,0 +1,251 @@
+# MASTER PRODUCTION HANDOVER & CONTINUITY ARCHIVE
+## Project: Turning Point Stories — S001 ("The Day My Son Said I Was Not His Father")
+## Strategic Direction: PIVOTING FROM 10-EPISODE VERTICAL SERIES TO CONTINUOUS FEATURE MOVIE
+
+TO THE RECEIVING AI / CHATGPT:
+I am uploading:
+1. My `S001_THE_DAY_MY_SON_SAID_I_WAS_NOT_HIS_FATHER` (v4.5) pre-production master package.
+2. The generated Google Flow / Veo 3.1 video clips we have produced so far (Shots 01 through 21).
+
+Read this entire handover document carefully. It records **what we set out to build**, the **exact prompts and parameters used for Shots 01–21**, every **empirical AI failure mode and continuity fix we discovered**, and the **strict production frameworks** we developed. 
+
+**CRITICAL NEW DIRECTION:** We are redirecting this project from a short-form 10-episode social series into a **MOVIE**. You must study what was initially generated for Episode 1 (Shots 01–21), understand every technical lesson and continuity rule documented below, and help me audit, refine, re-plan, or rebuild this into a cohesive movie.
+
+======================================================================
+1. CANONICAL STORY & LOCKED CONTINUITY BIBLE
+======================================================================
+- Story Authority: The full ~20,000-word literary manuscript in `00_MASTER_STORY/` is the absolute narrative authority (not the shortened 34-shot Episode 1 treatment in `03_GOOGLE_FLOW_PRODUCTION/`).
+- Setting: Contemporary Kumasi, Ghana. Modest real residential compound (cream plaster walls, red corrugated roof, swept earth yard, ceramic tile interior, concrete storeroom).
+- Canonical Character Ages & Roles:
+  * Kwame (58): Father who raised Kojo for 22 years. First-person narrator (V.O.) of the entire story AND on-screen character.
+  * Kojo (22): Son discovering the secret. (Age is strictly 22; ignore any "25–30" typo on legacy collage art).
+  * Ama (early 50s / 52): Mother.
+  * Kofi (60s): Biological father (appears in later episodes/acts; unused in Episode 1).
+  * Adwoa & Supporting Roles: Appear in later acts.
+- CRITICAL PLOT RULE: NO DNA report or clinical paternity test exists in this story. Paternity is revealed through an old folded letter (`PROP006`), a non-factual generic historical clinic form (`PROP007`), and personal confession.
+
+Locked Google Flow Character Entities, Images & Custom Voice IDs:
+1. `@S001_KWAME_58`:
+   - Image: `04_CHARACTER_LIBRARY/Present_Day/S001-CHR-001_Kwame/S001_CHR001_Kwame_LOCKED_MASTER_v1.png`
+   - Custom Voice ID: `184edd7e-2288-4410-bbf1-af258e731c3c` (Base: Algenib — mature Ghanaian English male, 58, deep, warm, slow, reflective).
+   - Locked Screen Wardrobe & Wrists (Established in Shot 02 & Shot 10): Royal-blue short-sleeve collared button-up shirt with chest pocket, black trousers, brown two-strap leather sandals. Right wrist is bare; LEFT wrist/hand wears a dark-strap silver wristwatch and gold wedding ring.
+2. `@S001_KOJO_22`:
+   - Image: `04_CHARACTER_LIBRARY/Present_Day/S001-CHR-002_Kojo/S001_CHR002_Kojo_LOCKED_MASTER_v1.png`
+   - Custom Voice ID: `db86bb81-4809-48a7-8118-85eabcbe146f` (Base: Enceladus — young Ghanaian English male, 22, clear, firm, strained).
+   - Locked Screen Wardrobe & Wrists (Established in Shot 16 & Shot 20): Cream short-sleeve collared button-up shirt with open camp collar, visible front buttons, short sleeves ending above the elbow, navy trousers, dark sandals. Forearms, wrists, and hands are 100% BARE DARK SKIN (strictly NO wristwatch, NO rings, NO wristbands, NO cuffs, NO sweatbands).
+3. `@S001_AMA_50s`:
+   - Image: `04_CHARACTER_LIBRARY/Present_Day/S001-CHR-003_Ama/S001_CHR003_Ama_LOCKED_MASTER_v1.png`
+   - Custom Voice ID: `42d64037-5248-4a5e-8fd1-a58273d02605` (Base: Callirrhoe — Ghanaian English female, early 50s, soft, tender, hesitant).
+   - Locked Screen Wardrobe & Wrists (Established in Shot 03 & Shot 17 Take 2): Fuller mature 52-year-old face, straight-cut square-neckline dress with short straight sleeves in a small dark-green and brown-gold checkerboard grid pattern, matching low rounded headwrap, small gold hoop earrings, dark sandals, 100% bare wrists/hands (NO peplum waist, NO ruffled sleeves, NO V-neck, NO bracelets, NO rings).
+
+Locked Set & Prop Continuity (Established on Video):
+- Family Hall (`S001_LOC002_Family_Hall_SOURCE_CROP.png`): Cream plaster walls; BARE large glossy off-white/cream ceramic floor tiles under Kwame's chair, sandals, and the centre table (strictly NO rug/mat under feet or table—the patterned rug is far behind Kwame under the blue-and-gold sofa); straight flat-topped rectangular dark-wood doorframes (strictly NO curved archways); wooden glass-fronted display cabinet against back wall inside the hall; small brown-framed wall picture with a frosted wall sconce light above it.
+- Kitchen (`S001_LOC006_Kitchen_REFERENCE_FOR_TEST.png`): Cream plaster walls, wooden louvred window above sink on left, three wooden wall shelves holding red/blue/white enamel pots, large aluminium pot on gas stove on metal stand, terracotta-brown ceramic floor tiles, dark-wood doorway to hall.
+- Storeroom (`S001_LOC005_Storeroom_REFERENCE_FOR_TEST.png`): 3m x 3m room, grey cement floor, floor-to-ceiling wooden shelves with brown cardboard file boxes on left, small louvred window in back wall, wicker basket and rolled mats on right, weathered galvanized tin box (`PROP005`) sitting on cement floor against back wall.
+- Props:
+  * Kwame's Chair (`PROP002`): Dark reddish-brown slatted wooden armchair with muted earth-toned cushion.
+  * Centre Table (`PROP004`): Low rectangular dark-brown wooden coffee table with slatted lower shelf.
+  * Broadsheet Newspaper: Spread on Kwame's lap (Shots 02, 04), pushed folded onto chair armrest (Shot 08), stays on armrest when Kwame stands (Shot 10).
+  * Brown Envelope (`PROP001`): Worn flat brown kraft-paper envelope, triangular flap, top-right corner creased inward.
+  * Letter Inside Envelope: Aged, yellowed, creased paper with clean aged edges (NOT burnt pirate parchment, NOT crisp white printer paper).
+
+======================================================================
+2. EMPIRICAL VEO 3.1 / GOOGLE FLOW CHALLENGES & PROVEN SOLUTIONS
+======================================================================
+Live production testing in Google Flow revealed 10 critical technical rules:
+
+1. Model Engine Constraint (`Veo 3.1 - Fast` vs. `Veo 3.1 - Quality`):
+   - `Veo 3.1 - Quality` (100 credits) REJECTS reference images, character entities, and audio IDs (only accepts text or start/end frames).
+   - `Veo 3.1 - Fast` (20 credits) is the ONLY engine compatible with `generate_video_with_references` (supporting up to 3 references + 1 audio reference).
+2. Strict 2-Visual-Reference Slot Budget (Shot 17 Discovery):
+   - Attaching 2 location/prop images + 1 `@character` entity exceeds Flow's effective slot budget and causes Veo to DROP the character likeness (Shot 17 Take 1 generated a younger woman in a ruffled peplum dress).
+   - FIX: Never attach more than 1 location/prop image when a `@character` entity is on screen. For hand-only macro close-ups (like Shot 20), drop the character entity and dedicate the 2 image slots to the props while defining bare hands in text.
+3. Video IDs Rejected (`INVALID_ARGUMENT` in Shot 04):
+   - `reference_image_media_ids` accepts ONLY still image IDs, never video IDs.
+4. Negative Phrasing & Corridor Hallucinations (Shot 04 Discovery):
+   - Phrases like "not ornate, not a palace, no infinite hallway" act as positive tokens and caused Veo to generate endless European colonnades. Attaching `LOC007_Corridor` forced brown terracotta tiles, a floor rug under Kwame's chair, infinite sunlit back rooms, and a walking stranger in the background.
+   - FIX: Use tight positive residential geometry ("1.2m wide x 3m long, terminating at a solid closed dark-wood door") and anchor hall/corridor shots to `LOC002` white tiles rather than `LOC007`.
+5. Literal Keyword Bleed & Posture Drift (Shot 20 Discovery):
+   - Mentioning "shirt cuffs" on a short-sleeve character forced Veo to draw detached white tennis sweatbands on bare wrists. Top-down table shots also defaulted to seating Kojo in a silver metal chair (breaking Shot 16 standing continuity).
+   - FIX: State exact anatomy ("short sleeves ending above elbow, 100% bare dark-skin forearms and bare wrists, NO cuffs/sweatbands") and anchor full-body stance even in macro shots ("standing upright on feet, strictly NO chair").
+6. Positive Texture Over Negative Text (Shot 20 Discovery):
+   - Phrases like "unreadable text" trigger sharp fake English typography.
+   - FIX: Describe paper markings positively as "soft out-of-focus grey wash lines and abstract blurred ink smudges" (and clean aged edges, NOT burnt parchment).
+7. Action-Reversal Loops & Hand-Withdrawal Locks (Shots 06 & 20 Discovery):
+   - Diffusion models try to complete symmetrical loops (opening a box lid or unfolding a letter, then folding it back shut at 07:00).
+   - FIX: Lock the 00:00 initial state (e.g., "box lid already open and unlocked from 00:00") AND physically separate hands from props at the end ("hands completely withdraw and exit the frame from 05:30 to 08:00, leaving the unfolded letter open face-up").
+8. Listener Spawning vs. Camera Staring (Shots 14 & 16 Discovery):
+   - Naming an off-screen listener ("looking at Kwame") caused Veo to clone a white-shirted shoulder onto the right edge in Shot 16. Removing the gaze target caused Kwame to stare straight into the camera lens in Shot 14 Take 2.
+   - FIX: Enforce unobstructed single shots ("strictly ONE person in frame, NO foreground shoulders") and lock eyeline strictly by angle ("head and eyes angled 15 degrees right/left of the camera lens").
+9. False-Positive Safety Filters (Shot 14 Take 3):
+   - Words like "framed portrait" + "exact face" triggered a "prominent people" policy block.
+   - FIX: Use "framed wall picture" and "consistent character appearance from @...".
+10. The Cross-Character Voiceover & Lip-Sync Trap (Shots 03, 14, 18, 21 — MOST CRITICAL FINDING):
+   - Whenever Character A is on screen silently (Ama in Shot 03, Kwame in Shot 14, Kojo in Shot 21) while off-screen narration is included in the prompt:
+     a) Veo's visual-to-voice bias often assigns Character A's voice instead of Kwame's, AND forces Character A's mouth to lip-sync the narration.
+     b) Passing `reference_audio_media_ids` (e.g., Kwame's `184edd7e...` which holds Shot 01's audio) caused Veo in Shot 21 Clip 2 to literally REPLAY Shot 01's words verbatim ("The first time my son looked at me...") instead of speaking Shot 21's script!
+     c) Replacing character tags with "off-screen narrator" caused mispronunciations ("embiloop" in Shot 14) and loud unwanted synth/choir drones.
+     d) Without a 1.0s silent pre-roll (`00:00–01:00`), Veo clips the first syllable.
+   - PROVEN SOLUTION: For cross-character V.O. shots where the on-screen actor must keep lips 100% sealed, generate pure silent acting in `[MODE: AMBIENCE ONLY / NO DIALOGUE]` (zero speech text and zero `reference_audio_media_ids` in Flow) and lay Kwame's separately recorded voice track in the video editor—OR pair clean silent video takes with clean audio takes in post-production.
+
+======================================================================
+3. MANDATORY PROMPT ENGINEERING & QA FRAMEWORKS
+======================================================================
+
+--- FRAMEWORK A: THE 6-PILLAR MASTER PRODUCTION MATRIX ---
+1. Audio Role & Mouth Discipline: Explicitly separate on-screen subject from voice source. V.O./Ambience: "Lips 100% sealed, closed, and motionless throughout." Spoken Dialogue: "Spoken aloud with natural lip sync" + 1.0s silent room-tone pre-roll (`00:00–01:00`) + strict ban on background music/drones.
+2. Shot-to-Shot Blocking & Posture Continuity: Verify standing/sitting/walking from the previous shot and lock eyeline away from the lens.
+3. Structural & Location Lineage: Lock room geometry (`LOC002` bare off-white glossy tiles, NO rug under feet/table, flat rectangular doorframes, strictly NO curved arches).
+4. Wardrobe & Accessory Constraints: Enforce positive sleeve/collar/dress cuts + explicit bare wrist or watch/ring continuity.
+5. Dynamic Micro-Actions: Avoid static "frozen" wording; specify subtle living micro-actions (slow breathing chest rise, eyes scanning, finger tremor, slow blink) + hand-withdrawal end-state locks.
+6. Clean Tagging, Reference Binding & Model Lock: Never put an off-screen character's `@tag` in the prompt text. Use `Veo 3.1 - Fast` with <= 2 visual references.
+
+--- FRAMEWORK B: AGENT AUDIT-FIRST GATE (Wrap around every prompt sent to Flow Agent) ---
+Never send a raw prompt directly to Flow to generate. Force the Flow Agent to audit first:
+1. CRITICAL INSTRUCTION: DO NOT CALL THE VIDEO GENERATION TOOL YET.
+2. Require 6-Pillar Audit findings & feasibility check (especially voice/lip-sync separation).
+3. Require exact backend parameter verification (`Veo 3.1 - Fast`, `reference_image_media_ids`, `reference_entity_ids`, `reference_audio_media_ids`).
+4. Require the agent to output an Upgraded Master Prompt in Format C below and wait for explicit "Go".
+
+--- FRAMEWORK C: THE v4.5 GOOGLE FLOW VIDEO PROMPT FORMAT ---
+[MODE: ON-SCREEN SPOKEN DIALOGUE | AMBIENCE ONLY / NO DIALOGUE | KWAME NARRATION / V.O.]
+Generate an 8-second portrait 9:16 cinematic clip for Turning Point Stories S001 [Scene/Shot ID] using Veo 3.1 - Fast. Photorealistic.
+CHARACTER: @[ON_SCREEN_ENTITY_ONLY]: [exact age, hair, beard, positive wardrobe cut, bare wrist/watch continuity]. Strictly ONE person in frame (never tag off-screen speakers).
+LOCATION & ARCHITECTURE: [Exact LOC filename, wall color, bare off-white tiles / cement floor, flat rectangular doorframes, NO curved arches, unobstructed foreground].
+PROPS: [Exact PROP filenames, 00:00 initial state lock, positive texture descriptions like soft grey-wash smudges].
+BLOCKING & CAMERA: Locked-off [framing], [standing/seated posture], camera [distance/height], eyeline angled [15 degrees left/right or down—never into lens]. Static tripod, zero camera movement.
+ACTION: Timestamped breakdown (`00:00–01:00`, `01:00–05:30`, `05:30–08:00`) with living micro-actions and hand-withdrawal locks.
+PROP STATE: [Carry-over end state].
+AUDIO: `[MODE: ...]` `00:00–01:00` silent dry room tone pre-roll; `[01:00]` exact spoken line or Foley; `[end_time–08:00]` dry room tone. Zero music, zero synth/choir drone.
+RESTRICTIONS: [Summarize all 6-pillar locks].
+
+--- FRAMEWORK D: THE 7-POINT MICROSCOPIC VIDEO QA AUDIT ---
+For every rendered clip, audit frame-by-frame across:
+1. Architecture & Background Geometry (doorframes, tiles, rugs, wall lights, furniture).
+2. Character Likeness, Wardrobe & Wrists (face, shirt/dress cut, bare wrists vs. watch/ring, extra people).
+3. Eyeline, Blocking & Acting (camera lens staring vs. off-lens gaze, standing vs. sitting).
+4. Prop & Frame-Edge Glitches (floating corners, morphing at 00:00–00:02, action reversal).
+5. Voice, Pronunciation & Audio Quality (locked voice timbre, mispronunciations, 1.0s pre-roll, unwanted music/drones).
+6. Lip-Sync & Mouth Discipline (sealed mouth on V.O. vs. natural sync on dialogue).
+7. Root-Cause & Guarantee Analysis (what worked, what regressed, exact fix/editorial trim).
+
+======================================================================
+4. COMPLETE PRODUCTION RECORD & PROMPTS USED (SHOTS 01 TO 21)
+======================================================================
+Below is the complete log of every shot attempted so far, the prompt/setup used, and the resulting video QA status:
+
+- SH01 (Compound exterior):
+  * Mode: `[MODE: KWAME NARRATION / V.O.]` | Assets: `LOC001` only.
+  * Prompt/Action: Wide static easing into slow 3m push-in on empty compound yard; Kwame V.O.: "The first time my son looked at me like a stranger, the sun was still high over our house in Kumasi."
+  * Outcome: Rendered cleanly. Kwame's audio track from Shot 01 (`184edd7e...`) became his locked voice reference.
+
+- SH02 (Family hall — Kwame seated):
+  * Mode: `[MODE: KWAME NARRATION / V.O.]` | Assets: `LOC002`, `PROP002`, `@S001_KWAME_58`.
+  * Prompt/Action: Medium push-in 3m to 2m; Kwame seated with open broadsheet newspaper on lap, distracted; Kwame V.O.: "I was fifty-eight. I believed the home I had worked for was still standing on truth."
+  * Outcome: **CANONICAL REFERENCE CLIP.** Locked white glossy floor tiles (rug far behind under sofa), low slatted coffee table (`PROP004`) in front, Kwame's blue shirt, sandals, bare right wrist, dark-strap watch & gold ring on left wrist/hand. (Minor lip movement on V.O.).
+
+- SH03 (Kitchen threshold — Ama cooking):
+  * Take 1: `[MODE: KWAME NARRATION / V.O.]` | Assets: `LOC006`, `@S001_AMA_50s`. Ama stirring soup with wooden spoon; Kwame V.O.: "Ama was making light soup. It seemed like an ordinary Saturday."
+  * Outcome Take 1: Visuals 10/10 (exact 52yo face, square-neck checkerboard dress, kitchen pots, lips 100% closed), **FAILED AUDIO** (Veo used a female voice instead of Kwame's male voice).
+  * Take 2 Prompt Rewritten: Added Pre-Flight Audit + explicit Voice Gender Lock (mature 58yo MALE voice, strictly NO female voice, locked tripod).
+
+- SH04 (Hall to corridor — Kwame calling Kojo):
+  * Takes 1 & 2 (with `LOC007` attached): Failed continuity (Take 1 turned 45° and spawned walking stranger in corridor; Take 2 had dead back-of-head; both added floor rug, brown tiles, sunlit back room, and removed table).
+  * Take 3 Prompt Rewritten: Dropped `LOC007`, used `LOC002` + `PROP002` + `@S001_KWAME_58` (Image IDs `bb183200...` + `b86c158f...`), rear OTS framing, bare off-white tiles, NO rug, 3m corridor ending at closed dark-wood door. Line: "Kojo, check the second metal box near the back wall. The keys are hanging behind the kitchen door."
+
+- SH05 (Storeroom — Kojo enters):
+  * Mode: `[MODE: ON-SCREEN SPOKEN DIALOGUE]` | Assets: `LOC005`, `PROP005`, `@S001_KOJO_22`.
+  * Prompt/Action: Kojo enters storeroom, sees closed galvanized tin box on cement floor against back wall, glances back and says: "Okay, Papa."
+  * Outcome: Rendered cleanly with smaller weathered galvanized box (`PROP005`) placed on floor beneath louvred window.
+
+- SH06 (Storeroom — Kojo sorts files):
+  * Take 1: `[MODE: KWAME NARRATION / V.O.]` | Assets: `PROP005`, `LOC005`, `@S001_KOJO_22`. Line: "He had helped me with papers before. Nothing about this felt dangerous." Outcome: 00:01–00:07 clean (bare wrists, sealed mouth, rubber-band bundle), **but** 00:00–00:01 had lid morphing, padlock still on front, clipped `"t"` at 00:00.
+  * Take 2 Prompt Rewritten (Fixes Applied): Locked lid already open and stationary from `00:00`, brass hasp unlocked (no closed padlock), `00:00–01:00` pure room-tone pre-roll. Outcome: **10/10 PASS ("It went perfectly").**
+
+- SH07 (Storeroom — Box falls):
+  * Mode: `[MODE: AMBIENCE ONLY / NO DIALOGUE]` | Assets: `LOC005` only (no people).
+  * Prompt/Action: Floor-level close shot; `00:00–01:00` brown cardboard box overhangs shelf; `01:00–02:50` slips off and crashes to cement floor spilling blurred papers; `02:50–08:00` motionless silence.
+  * Outcome: Rendered cleanly in media grid.
+
+- SH08 (Family hall — Kwame reacts):
+  * Mode: `[MODE: ON-SCREEN SPOKEN DIALOGUE]` | Assets: `LOC002`, `PROP002`, `@S001_KWAME_58`.
+  * Prompt/Action: Medium close-up; Kwame jerks upright, calls "Kojo?" toward corridor at `01:00`, pushes folded newspaper onto right wooden chair armrest, listens silently (`02:50–08:00`).
+  * Outcome: Rendered cleanly in media grid.
+
+- SH09 (Kitchen doorway — Ama hears crash):
+  * Mode: `[MODE: ON-SCREEN SPOKEN DIALOGUE]` | Assets: `LOC006`, `@S001_AMA_50s`.
+  * Prompt/Action: Ama turns from simmering pot holding wooden spoon toward hall doorway, asks "What happened?" at `01:00`, listens in stillness (`03:00–08:00`).
+  * Outcome: Rendered cleanly in media grid.
+
+- SH10 (Hall — Kwame answers & stands):
+  * Mode: `[MODE: ON-SCREEN SPOKEN DIALOGUE]` | Assets: `LOC002`, `PROP002`, `@S001_KWAME_58`.
+  * Prompt/Action: Seated in chair with bare off-white tiles (NO rug), newspaper on armrest; at `01:00` speaks "I think something fell."; at `04:00–08:00` stands up leaving newspaper on armrest.
+  * Outcome: Visually **10/10 PASS** (white tiles, watch/ring on left hand, bare right wrist, clean lip-sync; newspaper landed on viewer-right armrest and stayed put). Minor audio fix needed in edit: mute phantom paper rustle at `00:00–00:00.8` and unwanted string swell at `00:03.5–00:07`.
+
+- SH11 (Storeroom — Kojo lifts brown envelope):
+  * Mode: `[MODE: KWAME NARRATION / V.O.]` | Assets: `PROP001`, `PROP005`, `@S001_KOJO_22`.
+  * Prompt/Action: Close shot on hands inside open unlocked `PROP005` lifting creased brown envelope; Kwame V.O.: "He found what I had believed was safely buried."
+  * Outcome: `00:02–00:07` clean (bare wrists, clean narration); `00:00–00:02` lined paper morphed into envelope. User approved editorial fix: **trim `00:00–00:02` video in edit**.
+
+- SH12 (Storeroom — Kojo studies envelope):
+  * Mode: `[MODE: AMBIENCE ONLY / NO DIALOGUE]` | Assets: `PROP001`, `LOC005`, `@S001_KOJO_22`.
+  * Prompt/Action: Close-up holding closed creased brown envelope at chest height, mouth closed, shifting from curiosity to serious concern.
+  * Outcome: Rendered in media grid.
+
+- SH13 (Corridor — Kojo walks toward hall):
+  * Mode: `[MODE: KWAME NARRATION / V.O.]` | Assets: `LOC002` (locked white tiles; `LOC007` excluded), `PROP001`, `@S001_KOJO_22`.
+  * Prompt/Action: Medium tracking shot moving backward down short 3m cream-walled white-tiled corridor; Kojo walks rigidly holding closed envelope in bare right hand; Kwame V.O.: "When he came out, his face had changed."
+  * Outcome: Rendered in media grid.
+
+- SH14 (Hall — Kwame sees envelope):
+  * Mode: `[MODE: KWAME NARRATION / V.O.]` | Assets: `LOC002`, `PROP002`, `@S001_KWAME_58`. Line: "I knew that envelope. I had not seen it in twenty-two years."
+  * Take 1 Outcome: Flat rectangular doorway, clean left eyeline, clean dry Kwame audio (`"envelope"` pronounced properly), **but** floating brown corner in lower-left + lip-synced first sentence.
+  * Take 2 Outcome: Clear foreground, **but** curved archway, cabinet teleported, stared into camera lens, mispronounced `"embiloop"`, loud drone.
+  * Take 3 Outcome (Filter-safe rewrite removing `"portrait"`/`"exact face"`): **10/10 VISUALS** (rectangular door, wall sconce, clear foreground, locked left eyeline, **100% sealed lips**), audio still had `"embiloop"` + drone. **Editorial Solution:** Pair Take 3 Video + Take 1 Audio.
+
+- SH15 (Hall centre table — Kojo sets envelope down):
+  * Mode: `[MODE: AMBIENCE ONLY / NO DIALOGUE]` | Assets: `PROP001`, `PROP004`, `@S001_KOJO_22`.
+  * Prompt/Action: Close downward angle; Kojo standing behind table sets closed brown envelope flat on wood at `01:50` with firm tap, releases hand, stays standing.
+  * Outcome: Rendered in media grid.
+
+- SH16 (Hall — Kojo demands truth):
+  * Mode: `[MODE: ON-SCREEN SPOKEN DIALOGUE]` | Assets: `LOC002`, `PROP004`, `@S001_KOJO_22`. Line: "Papa, I want you to tell me the truth."
+  * Take 1 Outcome: Kojo 10/10, table/envelope/white tiles 10/10, **but** spawned cloned white-shirted shoulder on right edge + music swell at ends.
+  * Take 2 Prompt Rewritten: Enforced unobstructed single shot (`NO over-the-shoulder foreground person`), eyeline 15 degrees right of lens. Outcome: Rendered cleanly in media grid with white shoulder eliminated.
+
+- SH17 (Kitchen/hall threshold — Ama enters):
+  * Mode: `[MODE: ON-SCREEN SPOKEN DIALOGUE]` | Line: "Kojo, what were you doing for so long?"
+  * Take 1 (Attached `LOC006` + `LOC002` + `@S001_AMA_50s`): Failed 2-slot rule—dropped Ama's face, generated young woman in ruffled peplum dress + floral tablecloth table + bracelet/ring.
+  * Take 2 Rewritten (Dropped `LOC002`; attached ONLY `LOC006` + `@S001_AMA_50s`): **10/10 VISUALS & VOICE** (exact 52yo Ama, square-neck checkerboard dress, bare wrists, kitchen shelves behind her, clean lip-sync). Editorial fix: mute `00:00–01:8` string chord and cut out at `00:06.0`.
+
+- SH18 (Hall/Kitchen threshold — Ama freezes in fear):
+  * Mode: `[MODE: KWAME NARRATION / V.O.]` | Assets: `LOC006`, `@S001_AMA_50s` (with Pre-Flight Audit + Voice Gender Lock).
+  * Prompt/Action: Close-up at doorway threshold, lips 100% sealed, eyes angled 15° left in growing dread; Kwame V.O.: "Ama saw the envelope, and fear entered the room."
+  * Outcome: Worked well per user (*"the shot 18 worked better"*).
+
+- SH19 (Hall — Kojo "You both know what this is."):
+  * Mode: `[MODE: ON-SCREEN SPOKEN DIALOGUE]` | Assets: `LOC002`, `@S001_KOJO_22` (with Pre-Flight Audit).
+  * Prompt/Action: Unobstructed medium shot standing behind centre table with envelope, eyeline shifting 15° left to 15° right, speaks "You both know what this is."
+
+- SH20 (Hall table — Kojo opens envelope & unfolds letter):
+  * Mode: `[MODE: AMBIENCE ONLY / NO DIALOGUE]` | Assets: `PROP001`, `PROP004` (character omitted to respect 2-slot limit).
+  * Take 1 Outcome: Detached cream sweatbands on wrists, seated in silver chair, burnt parchment edges, folded paper shut at `07:00`.
+  * Take 2 Outcome: Fixed bare wrists and standing posture; sharp printed typography on form + folded shut. **User locked Take 2.**
+  * Take 3 (Audit-First Gate + Agent Optimization): Positive grey-wash texture, clean aged edges, hands withdrew at `05:30–08:00` leaving letter open face-up; standing posture & bare wrists 10/10.
+
+- SH21 (Hall — Kojo reads letter silently):
+  * Mode: `[MODE: KWAME NARRATION / V.O.]` | Assets: `LOC002`, `@S001_KOJO_22` (plus Kwame audio ID `184edd7e...` in Take 4). Line: "I knew the letter before he spoke. Some words never leave you."
+  * Outcomes across Takes 1–4:
+    - Earlier takes drifted into white crewneck/long sleeves or seated pose.
+    - Take 3 fixed standing pose and open camp-collar shirt, **but** rendered crisp white printer paper and used Kojo's voice.
+    - Take 4 (`Clip 1`) nailed rectangular doorframe, dark wood table, aged yellowed paper, standing camp-collar shirt, and deeper male voice, **but** lip-synced both sentences (`00:01–00:07`), added loud choir drone (`00:00–00:07`), and morphed a dark smudge onto left wrist (`00:02–00:07`).
+    - Take 3/Prior (`Clip 2`) kept lips 100% sealed (`00:00–00:07`) and bare wrists, **but** had curved arch, white tablecloth, crisp white paper, and literally replayed Shot 01's audio verbatim because of `reference_audio_media_ids`.
+
+======================================================================
+5. YOUR IMMEDIATE ASSIGNMENT FOR THE SERIES-TO-MOVIE PIVOT
+======================================================================
+1. Confirm you have analyzed the attached v4.5 pre-production package, the uploaded videos (Shots 01–21), and every rule, prompt, and failure mode in this handover document.
+2. Give me an honest **Strategic & Technical Assessment** of pivoting from a 10-episode 9:16 vertical series to a **MOVIE**:
+   - Evaluate our existing Shots 01–21 clips: which are usable as-is or with minor audio/trim fixes, which must be redone (e.g., solving Shot 21 via `[MODE: AMBIENCE ONLY]` + separate Kwame V.O. audio, and resolving whether aspect ratio stays 9:16 mobile movie or shifts to 16:9 widescreen cinema).
+   - Explain how we scale from the 34-shot Episode 1 treatment to the full ~20,000-word master story in `00_MASTER_STORY/` without losing the visual and wardrobe continuity we locked here.
+3. Wait for my direction before generating new movie scene prompts—and whenever we generate prompts for Google Flow, strictly follow **Format A (Audit-First Gate)**, **Format B/C (v4.5 Prompt Format)**, and **Format D (7-Point QA Audit)**.

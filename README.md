@@ -3,6 +3,10 @@
 Current direction (7 December 2026): standalone photorealistic cinematic movies, 30–60 minutes, using paid Google Flow for current production. S001 current modeled duration 47 minutes, subject to recorded timing. Fresh shoot from M01, existing clips historical only. Landscape master, portrait social derivatives for YouTube, Facebook and TikTok. Blender/Codex is an independent feasibility pilot. Earlier episodic and six-minute/45-shot versions are preserved as historical or alternate work.
 
 ## Start here
+- [Historical Flow source handovers](04_TECHNICAL_KNOWLEDGE_BASE/09_LEGACY_FLOW_HANDOVERS/README.md)
+- [Legacy technical lessons](04_TECHNICAL_KNOWLEDGE_BASE/10_LEGACY_FLOW_TECHNICAL_LESSONS_v1.0.md)
+- [Legacy shot failure register](04_TECHNICAL_KNOWLEDGE_BASE/11_LEGACY_SHOT_FAILURE_REGISTER_v1.0.csv)
+- [Current movie audit, prompt and QA standard](00_MASTER_PRODUCTION_RULES/04_MOVIE_FLOW_AUDIT_PROMPT_AND_QA_STANDARD_v1.0.md)
 - [Fresh shoot and format decision](05_PROJECT_HANDOVER/DECISION_FRESH_SHOOT_AND_FORMAT_2026-12-07.md)
 - [Clip and credit planning baseline](03_FILM_PROJECTS/S001/09_LONG_FORM_MOVIE_ADAPTATION/PRODUCTION_PLANNING/S001_FRESH_SHOOT_CLIP_AND_CREDIT_BASELINE_v1.0.md)
 - [38-scene clip budget](03_FILM_PROJECTS/S001/09_LONG_FORM_MOVIE_ADAPTATION/PRODUCTION_PLANNING/S001_SCENE_CLIP_BUDGET_v1.0.csv)
