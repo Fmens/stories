@@ -27,3 +27,6 @@ Kojo 22, Kwame 58, Ama early 50s, Kofi 60s. No invented DNA evidence. Kwame is n
 
 ## Open items
 Local Windows file inventory unavailable in this chat. No actual binary archives visible in the last verified GitHub tree. Full clip motion/audio QA, actual credit balance, current model compatibility, long-form screenplay and costed shot plan remain outstanding. Do not claim they are completed.
+
+## Asset audit decision — 7 December 2026
+User clarified that existing story, screenplay and production assets are the foundation. Full-story inventory and 38-scene crosswalk completed; 39 visual references verified in v4.3, including provisional and pending-approval assets. See ASSET_AUDIT and roadmap v1.1. Adapt existing screenplay next, then lock missing assets. No redesign, new prompts or credit spending authorized.
