@@ -30,3 +30,6 @@ Local Windows file inventory unavailable in this chat. No actual binary archives
 
 ## Asset audit decision — 7 December 2026
 User clarified that existing story, screenplay and production assets are the foundation. Full-story inventory and 38-scene crosswalk completed; 39 visual references verified in v4.3, including provisional and pending-approval assets. See ASSET_AUDIT and roadmap v1.1. Adapt existing screenplay next, then lock missing assets. No redesign, new prompts or credit spending authorized.
+
+## Continuous screenplay checkpoint — 7 December 2026
+User authorized adaptation and GitHub push. Directly reopened v4.3 literary manuscript and 38-scene screenplay. Adaptation v1.0 retains all 38 source scene beats with continuous M01–M38 IDs, restored causal and dialogue context, two distinct letters, supporting characters and partial reconciliation. Modeled 4513 spoken words, 45:50 runtime (not timed performance). See screenplay and adaptation ledger, including source letter chronology tension and provisional staging. Roadmap v1.2 governs next stage: user review and approval, then precise asset gap lock and footage reconciliation. Original binaries still absent; no new generation or credit use.

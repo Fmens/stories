@@ -5,7 +5,7 @@
 
 **Source authority:** v4.3 archive, complete literary edition (20,683 words) and original 38-scene working screenplay (5,334 words), with later v4.5 technical handover and asset audit. Dialogue below is selected, condensed or lightly adapted from the user's literary work. It is not a verbatim transcript. Scene IDs M01–M38 are new, while E##.## identifies the previous screenplay scene. Narration belongs to Kwame; PHONE and O.S. are separate audio roles. No music or generated readable document text is assumed. Existing 9:16 production framing retained provisionally. Actual release aspect ratio subject to confirmation.
 
-**Duration model:** 4320 counted spoken words (role-prefixed lines), 44:15 planned running time including scene-level staging allowances, opening title and ending hold/credits. This is a planning estimate at 125 spoken words/minute plus 12 seconds per scene, 24 for the opening and 32 for the ending, rounded up to five seconds. Not a measured read-through, exact final runtime or shot budget. Screenplay is a review draft. No prompt or generation is authorized.
+**Duration model:** 4513 counted spoken words (role-prefixed lines), 45:50 planned running time including scene-level staging allowances, opening title and ending hold/credits. This is a planning estimate at 125 spoken words/minute plus 12 seconds per scene, 24 for the opening and 32 for the ending, rounded up to five seconds. Not a measured read-through, exact final runtime or shot budget. Screenplay is a review draft. No prompt or generation is authorized.
 
 ## M01 | EXT. KWAME'S FAMILY COMPOUND / INT. FAMILY HALL — SATURDAY AFTERNOON
 *Source E01.01 · Planned 1:25 · Asset references: LOC001, LOC002, LOC006; CHR001–003; PROP002,004*
@@ -499,7 +499,7 @@ Kofi opens his mouth.
 KOFI'S WIFE (O.S.): Kofi? Who is there?
 
 ## M18 | EXT. KOFI'S GATE / HOUSE — CONTINUOUS
-*Source E05.01 · Planned 0:55 · Asset references: CAND-LOC014; CHR001–004; wife voice*
+*Source E05.01 · Planned 1:15 · Asset references: CAND-LOC014; CHR001–004; wife voice*
 
 Kofi looks toward the house.
 
@@ -511,9 +511,23 @@ Kojo is stung by the dismissal.
 
 KOJO: This is how you have lived, is it not? Keeping things small with words. Turning people's pain into something manageable. Did his wife know?
 
-Kofi hesitates and explains that she suspected more than she understood.
+AMA: I do not know.
+
+KOJO: Did she know?
+
+KOFI: Not everything.
+
+KOJO: What exactly was I to you?
+
+KOFI: You were my responsibility too.
 
 KOJO: You mean guilt.
+
+KOFI: That may also be true.
+
+KOJO: Did you ever once think of claiming me?
+
+KOFI: There were times I thought about it.
 
 KOFI: By then, your life already had shape. Kwame had chosen to raise you. You knew him as your father. To tear that open while you were growing would have destroyed you.
 
@@ -530,7 +544,7 @@ KOJO: You said it happened because your marriage was bad. Was that the whole sto
 
 KWAME: You were my son.
 
-Kofi's wife appears at the doorway. She looks from face to face.
+Kofi's wife, in her late forties with a cloth tied over her nightdress, appears at the doorway. She looks from face to face.
 
 KOFI'S WIFE: Kofi, what is going on?
 
@@ -814,7 +828,7 @@ AMA: He did not break it.
 
 KWAME: He only turned it over.
 
-The photograph is returned to the table. Ama looks at it.
+Kwame returns the photograph face down to the table, preserving the state visible at the later departure. Ama looks at it.
 
 AMA: You did not forgive me. Not really. Not then. But every morning, when it came to Kojo, you showed up. You would carry him when he had fever. You would buy medicine. You would come home with milk or diapers, even on days you barely spoke to me. I used to wonder how one man could be so wounded and still so faithful to a child.
 
@@ -853,27 +867,47 @@ She urges him to tell Kojo the truth about his choice, including the ugly part. 
 
 ADWOA: Then find it before Kojo does.
 
-The adults hear movement outside.
+Kwame's phone buzzes. He sees Kojo's name.
 
 ## M31 | EXT. FAMILY COMPOUND YARD — DAY
-*Source E08.03 · Planned 0:20 · Asset references: LOC004; CHR001–003, CAND-CHR006; PROP008,009*
+*Source E08.03 · Planned 0:25 · Asset references: LOC004; CHR001–003, CAND-CHR006; PROP008,009*
 
-Kojo stands outside with the small wooden document box. He has returned to the property and found it in Ama's room. The exact route and reason for this return remain unstated in the literary source. Do not invent a separate journey or secret search scene.
+KWAME: Kojo?
 
-AMA: Kojo.
+KOJO (PHONE): I came back for more things.
+
+KWAME: Where are you now?
+
+KOJO (PHONE): Outside.
+
+Kwame moves to the door and sees Kojo near the mango tree, beyond the washing line, with the small wooden document box. Ama follows him out. Adwoa remains nearby.
 
 KOJO: I found this in her room. There are letters inside.
 
 He opens the box, revealing old papers and a separate cream-coloured letter. Adwoa remains nearby. Continue directly into the reading.
 
 ## M32 | EXT. FAMILY COMPOUND YARD — CONTINUOUS
-*Source E09.01 · Planned 0:45 · Asset references: LOC004; CHR001–003, CAND-CHR006; PROP008, CAND-PROP010/019*
+*Source E09.01 · Planned 1:20 · Asset references: LOC004; CHR001–003, CAND-CHR006; PROP008, CAND-PROP010/019*
 
-Ama tries to explain. Kojo holds the cream letter out of her reach.
+KWAME: Kojo, bring the box here.
 
-KOJO: Context. That is another word adults use when truth begins to expose them. Did you know about this?
+KOJO: So paper also needs supervision now?
 
-He opens it. Editor insert, exact selected passage.
+KWAME: No. But context matters.
+
+KOJO: Context. That is another word adults use when truth begins to expose them.
+
+Ama takes a step forward. Kojo lifts the cream-coloured letter, folded in four, without an envelope. Ama recognises it.
+
+AMA: I have not read that in years.
+
+KOJO: That is not what I asked.
+
+He opens it. Editor insert, exact selected passages.
+
+KOJO (READING): ...Kwame knows now. He came to me with the letter and there is no more use pretending uncertainty. The child is almost certainly mine, but he says he will not allow the boy to grow under disgrace if silence can still save the home...
+
+Ama covers her mouth. Adwoa closes her eyes.
 
 KOJO (READING): ...I do not know whether to call his decision mercy or pride. Perhaps it is both. He says I should never confuse biology with fatherhood if I am not prepared to carry the burden openly...
 
@@ -898,7 +932,11 @@ KWAME: Yes.
 Ama's hands tremble. Kojo looks at her and then at the letter.
 
 ## M33 | EXT. FAMILY COMPOUND YARD — CONTINUOUS
-*Source E09.02 · Planned 2:15 · Asset references: LOC004; CHR001–003, CAND-CHR006; PROP008, CAND-PROP010*
+*Source E09.02 · Planned 2:20 · Asset references: LOC004; CHR001–003, CAND-CHR006; PROP008, CAND-PROP010*
+
+KOJO: And you kept this.
+
+AMA: I should have destroyed it.
 
 KOJO: That is your answer to everything. Burn it. Hide it. Silence it. As if truth is the problem.
 
@@ -989,7 +1027,7 @@ KWAME (V.O.): Names are public things. A man may suffer in private and bear it. 
 Fade through night ambience to morning. No imagined lawyer scene.
 
 ## M36 | INT. FAMILY HALL — MONDAY MORNING
-*Source E10.02 · Planned 1:15 · Asset references: LOC002/007; CHR001–003; phone, CAND-PROP011/012/013/015*
+*Source E10.02 · Planned 1:40 · Asset references: LOC002/007; CHR001–003; phone, CAND-PROP011/012/013/015*
 
 Just after eight, Kwame's phone rings.
 
@@ -1013,11 +1051,11 @@ KOJO: I came for the file.
 
 KWAME: It is there.
 
-Kojo retrieves the blue file and flips through its papers at the table. A school form falls out. He picks it up and notices the parent or guardian signature field.
+Kojo retrieves the blue file and flips through its papers at the table. He finds the birth certificate copy and pulls it free. Another paper falls to the floor. He notices the old junior-high school form and its parent or guardian signature field.
 
 KWAME (V.O.): My handwriting was there. My signature. My name.
 
-The form is an editor-created fictional prop with no invented personal data. Kojo finds the birth certificate copy.
+The form is an editor-created fictional prop with no invented personal data. Kojo picks it up and returns it to the file. Hold the small shift in his expression.
 
 KWAME: You spoke to a lawyer.
 
@@ -1033,7 +1071,15 @@ KOJO: And what made yours?
 
 KWAME: Pain. At first. Then habit. Then responsibility. Then love. Then all of them mixed.
 
-KOJO: I met the lawyer. I could say I want the truth to match the records. I could say I am angry and want distance. That would also be true.
+KOJO: I met the lawyer.
+
+KWAME: What did he say?
+
+KOJO: He asked why I wanted to change my name. And I realised I did not know how to answer in one sentence. I could say I want the truth to match the records. I could say I do not want to keep living under a lie. I could say I am angry and want distance. That would also be true.
+
+He looks at the school form again.
+
+KOJO: The problem is that documents are clean. Life is not.
 
 He pauses, looking down at the papers. No legal procedure or outcome is depicted.
 
@@ -1091,7 +1137,7 @@ KOJO: Can I stay here tonight?
 KWAME: Yes. Stay.
 
 ## M38 | INT. FAMILY HALL / KOJO'S BEDROOM — LATER / NIGHT
-*Source E10.04 · Planned 1:20 · Asset references: LOC002,003; CHR001–003; PROP003,009*
+*Source E10.04 · Planned 1:25 · Asset references: LOC002,003; CHR001–003; PROP003,009*
 
 Kojo lifts the bag from the corner. At his bedroom doorway he stops and looks back at Kwame.
 
@@ -1107,7 +1153,7 @@ KOJO: But I know you are the man who raised me.
 
 Kojo enters his room. No embrace or instant forgiveness. Transition to night. Kwame sits in the hall, looking at the family photograph, now upright. No invented legal resolution.
 
-KWAME (V.O.): That night, the house was quiet again, but not with the same silence as before. This silence had truth inside it now. Pain too. And distance. The wound remained. It would remain for a long time. But one thing had not been erased. Love had been damaged by concealment, but not destroyed by blood. Sometimes it is proven in the staying.
+KWAME (V.O.): That night, the house was quiet again, but not with the same silence as before. This silence had truth inside it now. Pain too. And distance. The wound remained. It would remain for a long time. But one thing had not been erased. Love had been damaged by concealment, but not destroyed by blood. I understood at last that fatherhood is not secured only by birth, nor cancelled only by revelation. Sometimes it is proven in the staying.
 
 Hold the photograph. Fade to black. End credits.
 
